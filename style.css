@@ -1,0 +1,263 @@
+* {
+
+
+3	+
+    margin: 0;
+4	+
+    padding: 0;
+5	+
+    box-sizing: border-box;
+6	+
+    font-family: Arial, sans-serif;
+7	+
+}
+8	+
+9	+
+html {
+10	+
+    scroll-behavior: smooth;
+11	+
+}
+12	+
+13	+
+body {
+14	+
+    background: #f4f4f9;
+15	+
+    color: #333;
+16	+
+}
+17	+
+18	+
+header {
+19	+
+    background: #29245c;
+20	+
+    color: white;
+21	+
+    padding: 20px 8%;
+22	+
+    display: flex;
+23	+
+    justify-content: space-between;
+24	+
+    align-items: center;
+25	+
+}
+26	+
+27	+
+nav a {
+28	+
+    color: white;
+29	+
+    text-decoration: none;
+30	+
+    margin-left: 20px;
+31	+
+}
+32	+
+33	+
+.hero {
+34	+
+    text-align: center;
+35	+
+    padding: 100px 20px;
+36	+
+    background: linear-gradient(135deg, #6256d9, #9675e8);
+37	+
+    color: white;
+38	+
+}
+39	+
+40	+
+.hero h1 {
+41	+
+    font-size: 40px;
+42	+
+    margin-bottom: 15px;
+43	+
+}
+44	+
+45	+
+.hero p {
+46	+
+    margin-bottom: 30px;
+47	+
+}
+48	+
+49	+
+.btn {
+50	+
+    display: inline-block;
+51	+
+    background: #ffb84d;
+52	+
+    color: #222;
+53	+
+    padding: 12px 25px;
+54	+
+    border-radius: 6px;
+55	+
+    text-decoration: none;
+56	+
+    margin-top: 15px;
+57	+
+}
+58	+
+59	+
+.events, .registration {
+60	+
+    padding: 60px 8%;
+61	+
+    text-align: center;
+62	+
+}
+63	+
+64	+
+.event-container {
+65	+
+    display: flex;
+66	+
+    justify-content: center;
+67	+
+    flex-wrap: wrap;
+68	+
+    gap: 25px;
+69	+
+    margin-top: 30px;
+70	+
+}
+71	+
+72	+
+.event-card {
+73	+
+    background: white;
+74	+
+    padding: 30px;
+75	+
+    width: 280px;
+76	+
+    border-radius: 10px;
+77	+
+    box-shadow: 0 3px 12px #ccc;
+78	+
+}
+79	+
+80	+
+.event-card h3 {
+81	+
+    color: #6256d9;
+82	+
+    margin-bottom: 15px;
+83	+
+}
+84	+
+85	+
+.event-card p {
+86	+
+    margin: 12px 0;
+87	+
+}
+88	+
+89	+
+.registration form {
+90	+
+    max-width: 450px;
+91	+
+    margin: 30px auto;
+92	+
+    display: flex;
+93	+
+    flex-direction: column;
+94	+
+    gap: 15px;
+95	+
+}
+96	+
+97	+
+input, select {
+98	+
+    padding: 14px;
+99	+
+    border: 1px solid #ccc;
+100	+
+    border-radius: 6px;
+101	+
+    font-size: 15px;
+102	+
+}
+103	+
+104	+
+button {
+105	+
+    background: #6256d9;
+106	+
+    color: white;
+107	+
+    padding: 14px;
+108	+
+    border: none;
+109	+
+    border-radius: 6px;
+110	+
+    cursor: pointer;
+111	+
+    font-size: 16px;
+112	+
+}
+113	+
+114	+
+button:hover {
+115	+
+    background: #4438a9;
+116	+
+}
+117	+
+118	+
+#message {
+119	+
+    color: green;
+120	+
+    font-weight: bold;
+121	+
+}
+122	+
+123	+
+footer {
+124	+
+    background: #29245c;
+125	+
+    color: white;
+126	+
+    text-align: center;
+127	+
+    padding: 25px;
+128	+
+}
+129	+
+130	+
+@media (max-width: 600px) {
+131	+
+    header {
+132	+
+        flex-direction: column;
+133	+
+        gap: 15px;
+134	+
+    }
+135	+
+136	+
+    nav a {
+137	+
+        margin: 5px;
+138	+
+    }
+139	+
+140	+
+    .hero h1 {
+141	+
+        font-size: 30px;
+142	+
+    }
+143	+
+}
