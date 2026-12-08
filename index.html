@@ -1,0 +1,171 @@
+!DOCTYPE html>
+
+
+2	+
+<html lang="en">
+3	+
+<head>
+4	+
+    <meta charset="UTF-8">
+5	+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+6	+
+    <title>Event Registration</title>
+7	+
+    <link rel="stylesheet" href="style.css">
+8	+
+</head>
+9	+
+<body>
+10	+
+11	+
+    <header>
+12	+
+        <h2>EventHub</h2>
+13	+
+        <nav>
+14	+
+            <a href="#home">Home</a>
+15	+
+            <a href="#events">Events</a>
+16	+
+            <a href="#register">Register</a>
+17	+
+            <a href="#contact">Contact</a>
+18	+
+        </nav>
+19	+
+    </header>
+20	+
+21	+
+    <section class="hero" id="home">
+22	+
+        <h1>Discover Amazing Events</h1>
+23	+
+        <p>Join exciting events and create unforgettable memories.</p>
+24	+
+        <a href="#register" class="btn">Register Now</a>
+25	+
+    </section>
+26	+
+27	+
+    <section class="events" id="events">
+28	+
+        <h2>Upcoming Events</h2>
+29	+
+30	+
+        <div class="event-container">
+31	+
+32	+
+            <div class="event-card">
+33	+
+                <h3>Technical Workshop</h3>
+34	+
+                <p>Learn the latest technologies from experts.</p>
+35	+
+                <p>Date: 15 January 2027</p>
+36	+
+                <a href="#register" class="btn">Register</a>
+37	+
+            </div>
+38	+
+39	+
+            <div class="event-card">
+40	+
+                <h3>Coding Competition</h3>
+41	+
+                <p>Show your programming skills and creativity.</p>
+42	+
+                <p>Date: 20 January 2027</p>
+43	+
+                <a href="#register" class="btn">Register</a>
+44	+
+            </div>
+45	+
+46	+
+            <div class="event-card">
+47	+
+                <h3>Tech Fest 2027</h3>
+48	+
+                <p>Experience technology, innovation and fun.</p>
+49	+
+                <p>Date: 25 January 2027</p>
+50	+
+                <a href="#register" class="btn">Register</a>
+51	+
+            </div>
+52	+
+53	+
+        </div>
+54	+
+    </section>
+55	+
+56	+
+    <section class="registration" id="register">
+57	+
+        <h2>Event Registration Form</h2>
+58	+
+59	+
+        <form id="registrationForm">
+60	+
+61	+
+            <input type="text" id="name"
+62	+
+                   placeholder="Full Name" required>
+63	+
+64	+
+            <input type="email" id="email"
+65	+
+                   placeholder="Email Address" required>
+66	+
+67	+
+            <input type="tel" id="phone"
+68	+
+                   placeholder="Phone Number"
+69	+
+                   pattern="[0-9]{10}" required>
+70	+
+71	+
+            <input type="text" id="college"
+72	+
+                   placeholder="College Name" required>
+73	+
+74	+
+            <select id="event" required>
+75	+
+                <option value="">Select Event</option>
+76	+
+                <option>Technical Workshop</option>
+77	+
+                <option>Coding Competition</option>
+78	+
+                <option>Tech Fest 2027</option>
+79	+
+            </select>
+80	+
+81	+
+            <button type="submit">Submit Registration</button>
+82	+
+83	+
+        </form>
+84	+
+85	+
+        <p id="message"></p>
+86	+
+    </section>
+87	+
+88	+
+    <footer id="contact">
+89	+
+        <p>Contact: eventhub@example.com</p>
+90	+
+        <p>© 2027 EventHub. All Rights Reserved.</p>
+91	+
+    </footer>
+92	+
+93	+
+    <script src="script.js"></script>
+94	+
+</body>
+95	+
+</html>
