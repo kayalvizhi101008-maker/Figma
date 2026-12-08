@@ -1,0 +1,37 @@
+@import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
+
+
+2	+
+* {
+3	+
+  -webkit-font-smoothing: antialiased;
+4	+
+  box-sizing: border-box;
+5	+
+}
+6	+
+html,
+7	+
+body {
+8	+
+  margin: 0px;
+9	+
+  min-height: 100%;
+10	+
+}
+11	+
+/* a blue color as a generic focus style */
+12	+
+button:focus-visible {
+13	+
+  outline: 2px solid #4a90e2 !important;
+14	+
+  outline: -webkit-focus-ring-color auto 5px !important;
+15	+
+}
+16	+
+a {
+17	+
+  text-decoration: none;
+18	+
+}
